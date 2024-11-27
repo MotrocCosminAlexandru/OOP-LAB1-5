@@ -1,0 +1,6 @@
+﻿  OPP LAB3.cpp
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OPP LAB3\OPP LAB3\OPP LAB3.cpp(1,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OPP LAB3\OPP LAB3\OPP LAB3.cpp(80,17): warning C4566: character represented by universal-character-name '\u021B' cannot be represented in the current code page (1252)
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OPP LAB3\OPP LAB3\OPP LAB3.cpp(83,17): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OPP LAB3\OPP LAB3\OPP LAB3.cpp(88,17): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  OPP LAB3.vcxproj -> C:\Users\M.Cosmin\OneDrive\Desktop\Projects\CPP PROJECTS\Facultate\Motroc Cosmin Alexandru OOP LAB1-5\OPP LAB3\x64\Debug\OPP LAB3.exe
